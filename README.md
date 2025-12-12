@@ -7,7 +7,7 @@
 
 > **Interactive exploratory data analysis dashboard for Airbnb NYC with 7+ visualizations and real-time filters**
 
-🎨 **[Live Demo](https://your-app.streamlit.app)** | 📓 **[Kaggle Notebook](https://kaggle.com/your-notebook)** | 📄 **[Documentation](docs/)**
+🎨 **[Live Demo](https://portfolio-eda-storytelling-cmhh22.streamlit.app/)** | 📓 **[Kaggle Notebook](https://kaggle.com/your-notebook)** | 📄 **[Documentation](docs/)**
 
 ## 🎯 Project Objective
 
